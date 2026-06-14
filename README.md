@@ -145,6 +145,7 @@ An interactive Power BI dashboard was developed to present key findings visually
 ---
 
 ## Dashboard Preview
+[customer_behavior_dashboard.pdf](https://github.com/user-attachments/files/28925209/customer_behavior_dashboard.pdf)
 
 **Power BI File:**
 `customer_behavior_dashboard.pbix`
